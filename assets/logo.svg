@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Estufa de mudas com etiqueta">
+  <path d="M30 218 L30 120 Q30 26 120 26 Q210 26 210 120 L210 218" fill="#dff0dc" stroke="#4c6b4f" stroke-width="7"/>
+  <line x1="75" y1="44" x2="75" y2="218" stroke="#a9c8ad" stroke-width="4"/>
+  <line x1="165" y1="44" x2="165" y2="218" stroke="#a9c8ad" stroke-width="4"/>
+  <line x1="30" y1="120" x2="210" y2="120" stroke="#a9c8ad" stroke-width="4"/>
+  <line x1="120" y1="96" x2="120" y2="168" stroke="#2e7d32" stroke-width="7" stroke-linecap="round"/>
+  <path d="M120 122 Q88 118 78 88 Q112 88 120 122" fill="#43a047"/>
+  <path d="M120 108 Q152 104 162 74 Q128 74 120 108" fill="#66bb6a"/>
+  <circle cx="120" cy="84" r="14" fill="#f2a93b"/>
+  <circle cx="120" cy="84" r="6" fill="#fff3b0"/>
+  <ellipse cx="120" cy="170" rx="42" ry="8" fill="#5d3f20"/>
+  <path d="M76 168 L164 168 L150 218 L90 218 Z" fill="#b35f38"/>
+  <rect x="72" y="160" width="96" height="14" rx="3" fill="#c96f45"/>
+  <g transform="rotate(-8 168 196)">
+    <rect x="138" y="184" width="66" height="26" rx="3" fill="#fffbe9" stroke="#cbb877" stroke-width="2"/>
+    <text x="171" y="202" text-anchor="middle" font-family="monospace" font-size="13" font-weight="bold" fill="#4a3a1a">doc ✓</text>
+  </g>
+</svg>
